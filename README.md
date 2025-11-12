@@ -26,3 +26,8 @@ Before running the Terraform scripts, ensure you have:
 - **AWS CLI** configured with your credentials  
   ```bash
   aws configure
+
+## 🧑‍💻 Author
+**Osama Faisal**  
+Cloud & DevOps Engineer Intern  
+[LinkedIn Profile](https://www.linkedin.com/in/i-am-osama-faisal/)
